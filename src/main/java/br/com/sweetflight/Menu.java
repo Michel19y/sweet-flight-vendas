@@ -147,8 +147,12 @@ public class Menu {
 
     // ---------- leitura de dados ----------
 
+    /**
+     * Mostra a pergunta em uma linha própria (println): a janela Output do
+     * NetBeans só exibe o texto quando a linha termina.
+     */
     private String lerTexto(String rotulo) {
-        System.out.print(rotulo);
+        System.out.println(rotulo.trim());
         if (!entrada.hasNextLine()) {
             return null;
         }
