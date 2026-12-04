@@ -5,13 +5,10 @@
 Protótipo em Java (menu de console, dados em memória) para o atendente cadastrar voos e
 passageiros, registrar, consultar e cancelar vendas e ver o resumo de cada voo.
 
-## Integrantes (Grupo 1)
+## Integrantes (Grupo 10)
 
-- Felipe de Liz Moraes
-- Giovana Silva de Souza
-- João Pedro Santolin Salomon
-- Michel Augusto Gabiatti
-- Otávio Rodrigo Pereira Brignoni
+- Jean Michel Ribeiro dos Santos
+- Roberto Victor da Silva Rodriguez
 
 ## Ambiente
 
